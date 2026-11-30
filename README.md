@@ -12,7 +12,8 @@
 
 Spēles galvenais uzdevums ir savākt piecas gaismas daļiņas un nokļūt līdz pilij. Spēlētājam būs trīs dzīvības, un katra sadursme ar monstru atņems vienu dzīvību. Ja visas dzīvības tiks zaudētas, spēle beigsies ar zaudējumu.
 
-Spēles vide būs tumša, bet sarkanais putns un gaismas daļiņas būs labi pamanāmi. Spēle tiks veidota C++ programmēšanas valodā un būs paredzēta datoriem. Tā būs piemērota cilvēkiem, kuriem patīk 2D piedzīvojumu un izdzīvošanas spēles. 
+Spēles vide būs tumša, bet sarkanais putns un gaismas daļiņas būs labi pamanāmi. Spēle tiks veidota C++ programmēšanas valodā un būs paredzēta datoriem. Tā būs piemērota cilvēkiem, kuriem patīk 2D piedzīvojumu un izdzīvošanas spēles. <img width="1495" height="787" alt="image" src="https://github.com/user-attachments/assets/ac0f7864-c701-409f-9530-e8527e30ef8d" />
+
 ## B. Game Goals and Rules
 
 **Spēles galvenais mērķis:** savākt visas 5 gaismas daļiņas un nokļūt līdz pilij.
