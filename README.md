@@ -164,7 +164,7 @@ Spēles izstrādes laikā pārbaudīšu, vai visas galvenās funkcijas darbojas 
 - [README.md un Markdown – GeeksforGeeks](https://www.geeksforgeeks.org/git/what-is-readme-md-file/)
 - [GitHub Markdown noformēšanas pamācība](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
----*Spēles ideja un ekrāna makets ir mans paša izstrādāts darbs. Super Mario Bros. izmantota tikai kā iedvesmas avots.*
+*Spēles ideja un ekrāna makets ir mans paša izstrādāts darbs. Super Mario Bros. izmantota tikai kā iedvesmas avots.*
 
 
 
