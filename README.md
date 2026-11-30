@@ -106,6 +106,7 @@ Ja putns pieskaras gaismas daļiņai:
 Ja lightCount ir vienāds ar 5:
     Atļauj sasniegt pili
 ```Šī loģika ļaus spēlei pārbaudīt, cik daļiņu spēlētājs ir savācis, un noteikt, kad viņš var doties uz finišu.
+```
 
 ## G. Minimālā spēlējamā versija un darba plāns
 
