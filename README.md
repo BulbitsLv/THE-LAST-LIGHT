@@ -81,6 +81,91 @@ Spēles darbība notiks vienā nelielā 2D meža līmenī. Ekrānā būs redzams
 
 *Šis ir manis veidots spēles makets, kas parāda plānoto spēles izskatu.*
 
+## F. Īss tehniskais plāns C++
+
+Spēli jāizstrādā **C++ programmēšanas valodā**. Spēles darbībai izmantošu visu iespējamo ko iemācīšos stundās un vēl daudz interneta resursus. Ar tiem varēs noteikt putna atrašanās vietu, dzīvību skaitu un savākto daļiņu daudzumu.
+
+### Galvenie mainīgie
+
+| Mainīgais | Datu tips | Uzdevums |
+|---|---|---|
+| `lives` | int | Saglabā spēlētāja dzīvību skaitu |
+| `lightCount` | int | Saglabā savākto gaismas daļiņu skaitu |
+| `playerX` | float | Saglabā putna atrašanās vietu |
+| `gameOver` | bool | Norāda, vai spēle ir beigusies |
+| `gameWon` | bool | Norāda, vai spēlētājs ir uzvarējis |
+
+### Pseidokods
+
+Piemērs tam, kā darbosies gaismas daļiņu savākšana:
+
+```text
+Ja putns pieskaras gaismas daļiņai:
+    Palielina lightCount par 1
+    Noņem daļiņu no spēles laukuma
+Ja lightCount ir vienāds ar 5:
+    Atļauj sasniegt pili
+```Šī loģika ļaus spēlei pārbaudīt, cik daļiņu spēlētājs ir savācis, un noteikt, kad viņš var doties uz finišu.
+
+## G. Minimālā spēlējamā versija un darba plāns
+
+### MVP – pirmā spēlējamā versija
+
+Pirmajā spēles versijā būs šādas funkcijas:
+
+- [ ] Spēles sākuma ekrāns.
+- [ ] Putna pārvietošanās un lēkšana.
+- [ ] Piecu gaismas daļiņu savākšana.
+- [ ] Ēnu monstri un sadursmes.
+- [ ] Trīs dzīvības un to attēlošana.
+- [ ] Uzvaras un zaudējuma ekrāns ar iespēju sākt no jauna.
+
+MVP ļaus izspēlēt vienu pilnu līmeni no sākuma līdz beigām un pēc tam sākt jaunu mēģinājumu.
+
+### Izstrādes posmi
+
+| Posms | Darbs | Sasniedzamais rezultāts |
+|---|---|---|
+| 1. posms | Izveidot spēles logu un putna kustības | Putns var pārvietoties un lēkt |
+| 2. posms | Pievienot gaismas daļiņas un monstrus | Var savākt daļiņas un zaudēt dzīvības |
+| 3. posms | Pievienot pili un spēles beigu nosacījumus | Var uzvarēt vai zaudēt un sākt no jauna |
+
+**Idejas, ko varētu pievienot vēlāk:**
+1. Papildu līmeni ar jauniem šķēršļiem.
+2. Dažādus bonusus, kurus spēlētājs var savākt.
+3. Noslēptas spēles beigas
+
+## H. Pārbaudes plāns
+
+Spēles izstrādes laikā pārbaudīšu, vai visas galvenās funkcijas darbojas pareizi.
+
+| Situācija vai sākuma stāvoklis | Spēlētāja darbība | Sagaidāmais rezultāts |
+|---|---|---|
+| Spēle ir sākusies | Nospiež A vai D | Putns pārvietojas attiecīgajā virzienā |
+| Putns atrodas pie gaismas daļiņas | Pieskaras daļiņai | Daļiņa pazūd un skaits palielinās par 1 |
+| Putnam ir 3 dzīvības | Pieskaras monstram | Dzīvību skaits samazinās līdz 2 |
+| Putnam ir 1 dzīvība | Pieskaras monstram | Parādās zaudējuma ekrāns |
+| Ir savāktas visas 5 daļiņas | Putns sasniedz pili | Parādās uzvaras ekrāns |
+| Spēle ir beigusies | Nospiež R | Sākas jauna spēle ar 3 dzīvībām un 0 daļiņām |
+
+| Posms | Darbs | Sasniedzamais rezultāts |
+|---|---|---|
+| 1. posms | Izveidot spēles logu un putna kustības | Putns var pārvietoties un lēkt |
+| 2. posms | Pievienot gaismas daļiņas un monstrus | Var savākt daļiņas un zaudēt dzīvības |
+| 3. posms | Pievienot pili un spēles beigu nosacījumus | Var uzvarēt vai zaudēt un sākt no jauna |
+
+## I. Avoti
+
+**Iedvesmas spēle:**
+-[Super Mario Bros](https://en.wikipedia.org/wiki/Super_Mario_Bros.)
+
+**Izmantotie mācību materiāli:**
+- [README.md un Markdown – GeeksforGeeks](https://www.geeksforgeeks.org/git/what-is-readme-md-file/)
+- [GitHub Markdown noformēšanas pamācība](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+
+---
+
+
 
 
 
