@@ -9,7 +9,7 @@ Player::Player(float x, float y) : position{x, y}
 
 void Player::Update(float deltaTime)
 {
-    const float speed = 240.0f;
+
     Vector2 direction{0.0f, 0.0f};
     if (IsKeyDown(KEY_D) || IsKeyDown(KEY_RIGHT)) direction.x += 1.0f;
     if (IsKeyDown(KEY_A) || IsKeyDown(KEY_LEFT))  direction.x -= 1.0f;
@@ -24,10 +24,9 @@ void Player::Update(float deltaTime)
 void Player::Draw()
 
 {
-    DrawRectangleV(position, Vector2{size, size}, SKYBLUE);
-    Rectangle sourceRect{0.0f, 0.0f, textura.width, textura.height};
+    Rectangle source{0.0f, 0.0f, static_cast<float>(textura.width), static_cast<float>(textura.height)};
     Rectangle destination{position.x, position.y, size, size};
-    DrawTexturePro(textura, sourceRect, destination, Vector2{0.0f, 0.0f}, 0.0f,  WHITE);
+    DrawTexturePro(textura, source, destination, Vector2{0.0f, 0.0f}, 0.0f,  WHITE);
 }
 
 void Player::SetSpeed(float newSpeed)
